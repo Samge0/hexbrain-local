@@ -1,0 +1,10 @@
+services:
+  hexbrain:
+    build: .
+    container_name: hexbrain-local
+    ports:
+      - "8846:8846"
+    volumes:
+      - ./site:/data/site:ro
+      - ./data/hexbrain.db:/data/hexbrain.db:ro
+    restart: unless-stopped

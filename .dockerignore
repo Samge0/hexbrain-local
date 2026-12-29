@@ -1,0 +1,3 @@
+# build context stays tiny: the 500MB data tree is volume-mounted, never copied
+*
+!server.py

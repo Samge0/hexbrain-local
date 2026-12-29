@@ -1,0 +1,13 @@
+# huge data trees: redistributed via Release zips, not git
+site/
+data/
+*.zip
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# scratch/logs
+*.log
+server_run.log
